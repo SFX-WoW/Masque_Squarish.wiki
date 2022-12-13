@@ -21,8 +21,6 @@ This page serves to recognize those who have contributed to this project. To add
 
 ## [Translators][Top]
 
-_**Note:** Translations marked with a * were copied from similar projects._
-
 ### Chinese
 
 - _[Unknown](https://www.curseforge.com/members/_ForgeUser655960 "Unknown @ CurseForge")_ *
