@@ -4,12 +4,14 @@
 
 [b]Masque: Squarish[/b] is an add-on that adds a set of skins for [url="http://www.wowinterface.com/downloads/info12097"]Masque[/url].
 
+[b]Note:[/b] This is a continuation of [url="https://www.wowinterface.com/downloads/info9096"]Masque: SimpleSquare[/url]. Continued with permission, renamed out of necessity.
+
 [size="4"][color="Orange"]Skin[/color][/size]
 
 This add-on contains the following skins:
 
 [list]
-[*] [b]Squarish[/b] - A port of the original [url="https://www.wowinterface.com/downloads/info7893"]SimpleSquare[/url] skin for [i]cyCircled[/i].
+[*] [b]Squarish[/b] - A port of the original [url="https://www.wowinterface.com/downloads/info7893"]SimpleSquare[/url] skin for [url="https://www.wowinterface.com/downloads/info6287"]cyCircled[/url].
 [*] [b]Squarish Thin[/b] - An thinner version of [b]Squarish[/b] created by [url="https://www.wowinterface.com/forums/member.php?userid=28751"]Phanx[/url].
 [/list]
 
@@ -30,18 +32,18 @@ Install the package through your preferred add-on manager or extract the archive
 [size="4"][color="Orange"]Credits[/color][/size]
 
 [list]
-[*] [url="https://www.wowinterface.com/forums/member.php?action=getinfo&userid=71237"]ScythXIII[/url] for the original [url="https://www.wowinterface.com/downloads/info7893"]SimpleSquare[/url] skin for [i]cyCircled[/i].
-[*] [url="https://www.wowinterface.com/forums/member.php?action=getinfo&userid=65557"]Moonwitch[/url] for the port to [i]ButtonFacade[/i].
+[*] [url="https://www.wowinterface.com/forums/member.php?action=getinfo&userid=71237"]ScythXIII[/url] for the original [url="https://www.wowinterface.com/downloads/info7893"]SimpleSquare[/url] skin for [url="https://www.wowinterface.com/downloads/info6287"]cyCircled[/url].
+[*] [url="https://www.wowinterface.com/forums/member.php?action=getinfo&userid=65557"]Moonwitch[/url] for the port to ButtonFacade.
 [*] [url="https://www.wowinterface.com/forums/member.php?userid=28751"]Phanx[/url] for the [b]Thin[/b] version and for [url="https://www.wowinterface.com/downloads/info9096"]the port[/url] to [url="http://www.wowinterface.com/downloads/info12097"]Masque[/url].
 [/list]
 
 [size="4"][color="Orange"]Feedback[/color][/size]
 
-For bug reports and suggestions, use the [url="https://github.com/SFX-WoW/Masque_Squarish/issues"]issue tracker[/url]. Direct any questions or comments to [url="https://discord.gg/DDVqkd6"]Discord[/url].
+For bug reports and suggestions, use the [url="https://github.com/SFX-WoW/Masque_Squarish/issues"]issue tracker[/url] on GitHub. Direct any questions or comments to [url="https://discord.gg/DDVqkd6"]Discord[/url].
 
 [size="4"][color="Orange"]Localization[/color][/size]
 
-To help translate this add-on, use the [url="https://www.curseforge.com/wow/addons/masque-squarish/localization"]localization system[/url] on CurseForge. Alternatively, you can use the [url="https://github.com/SFX-WoW/Masque_Squarish/issues"]issue tracker[/url].
+To help translate this add-on, use the [url="https://www.curseforge.com/wow/addons/masque-squarish/localization"]localization system[/url] on CurseForge. Alternatively, you can use the [url="https://github.com/SFX-WoW/Masque_Squarish/issues"]issue tracker[/url] on GitHub.
 
 [size="4"][color="Orange"]Links[/color][/size]
 
@@ -54,5 +56,4 @@ To help translate this add-on, use the [url="https://www.curseforge.com/wow/addo
 [*] [url="https://github.com/SFX-WoW/Masque_Squarish"]GitHub[/url]
 [*] [url="https://www.curseforge.com/wow/addons/masque-squarish"]CurseForge[/url]
 [*] [url="https://addons.wago.io/addons/masque-squarish"]Wago.io[/url]
-[*] [url="https://www.wowinterface.com/downloads/info26494"]WoW Interface[/url]
 [/list]
