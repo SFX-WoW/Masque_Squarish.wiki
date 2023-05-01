@@ -12,6 +12,7 @@
 ## [10.1.0][Top]
 
 - Added an `IconTexture` for the **AddOns** menu. (#9)
+- Updated the `API_VERSION` to `100100`.
 - Updated the `Interface` version for **Retail** to `100100`. (#8)
 
 ## [10.0.7][Top]
