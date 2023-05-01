@@ -1,4 +1,3 @@
-<a name="Top"></a>
 [![Masque][SVG-Masque]][Masque]
 [![Discord][SVG-Discord]][Discord]
 [![Twitter][SVG-Twitter]][Twitter]
@@ -37,11 +36,11 @@ Install the package through your preferred add-on manager or extract the archive
 
 ## [Feedback][Top]
 
-For bug reports and suggestions, use the [issue tracker] on GitHub. Direct any questions or comments to [Discord].
+For bug reports and suggestions, use the [issue tracker]. Direct any questions or comments to [Discord].
 
 ## [Localization][Top]
 
-To help translate this add-on, use the [localization system]. Alternatively, you can use the [issue tracker] on GitHub.
+To help translate this add-on, use the [localization system]. Alternatively, you can use the [issue tracker].
 
 ## [Links][Top]
 
@@ -72,7 +71,7 @@ To help translate this add-on, use the [localization system]. Alternatively, you
 
 [GitHub]: https://github.com/SFX-WoW/Masque_Squarish (View on GitHub)
 [Wago.io]: https://addons.wago.io/addons/masque-squarish (View on Wago.io)
-[WoW Interface]: https://www.wowinterface.com/downloads/info8869 (View on WoW Interface)
+[WoW Interface]: https://www.wowinterface.com/downloads/info26494 (View on WoW Interface)
 
 [//]: # (Images)
 
