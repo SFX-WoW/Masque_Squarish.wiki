@@ -2,9 +2,27 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [10.1.0](#1010)
+- [10.0.7](#1007)
+- [10.0.5](#1005)
 - [10.0.0](#1000)
 
 </p></details>
+
+## [10.1.0][Top]
+
+- Added an `IconTexture` for the **AddOns** menu. (#9)
+- Updated the `Interface` version for **Retail** to `100100`. (#8)
+
+## [10.0.7][Top]
+
+- Updated the `Interface` version for **Retail** to `100007`. (#7)
+
+## [10.0.5][Top]
+
+- Updated the `Interface` version for **Retail** to `100005`.
+- Updated the `Interface` version for **Wrath Classic** to `30401`.
+- Updated the skins for **Masque** 10.0.5.
 
 ## [10.0.0][Top]
 
@@ -13,8 +31,8 @@
 - Added _Wrath Classic_ support.
 - Updated the Interface version for _Retail_ to `100002`.
 - Updated the `Cooldown` and `ChargeCooldown` sizes to not overlap the `Normal` regions.
-- Updated the `Flash` region to use a solid color and positioned them below the `Normal` regions.
-- Updated the size of the `QuestBorder` region.
+- Updated the `Flash` regions to use a solid color and positioned them below the `Normal` regions.
+- Updated the size of the `QuestBorder` regions.
 - Updated the positions of the `HotKey`, `Count` and `Name` regions.
 
 [//]: # (Links)
