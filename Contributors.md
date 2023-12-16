@@ -48,7 +48,7 @@ This page serves to recognize those who have contributed to this project. To add
 ---
 
 > [!NOTE]
-> Some translations copied from similar projects.
+> Translation copied from a similar project.
 
 [//]: # (Links)
 
