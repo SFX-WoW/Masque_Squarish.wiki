@@ -45,7 +45,9 @@ This page serves to recognize those who have contributed to this project. To add
 
 - [Yllelder7](https://www.curseforge.com/members/Yllelder7 "Yllelder7 @ CurseForge") ⓘ
 
-> ⓘ Translation copied from another project.
+### Notes
+
+ⓘ Translation copied from another project.
 
 [//]: # (Links)
 
