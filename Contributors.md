@@ -54,4 +54,4 @@ This page serves to recognize those who have contributed to this project. To add
 [//]: # (Links)
 
 [Top]: #Top (Top of the Page)
-[ⓘ] # (Translation copied from a another project.)
+[ⓘ]: # (Translation copied from a another project.)
