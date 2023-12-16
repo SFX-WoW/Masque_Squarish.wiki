@@ -45,6 +45,8 @@ This page serves to recognize those who have contributed to this project. To add
 
 - _[Unknown](https://www.curseforge.com/members/_ForgeUser233903 "Unknown @ CurseForge")_ *
 
+---
+
 > [!NOTE]
 > Some translations copied from similar projects.
 
