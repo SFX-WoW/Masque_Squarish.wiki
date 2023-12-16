@@ -47,7 +47,7 @@ This page serves to recognize those who have contributed to this project. To add
 
 ##
 
-ⓘ Translation copied from another project.
+**ⓘ:** Translation copied from another project.
 
 [//]: # (Links)
 
