@@ -39,7 +39,7 @@ This page serves to recognize those who have contributed to this project. To add
 
 ### Russian
 
-- [ZamestoTV](https://www.curseforge.com/members/hubbotu "ZamestoTV @ CurseForge") ⓘ
+- [ZamestoTV](https://www.curseforge.com/members/ZamestoTV "ZamestoTV @ CurseForge") ⓘ
 
 ### Spanish
 
