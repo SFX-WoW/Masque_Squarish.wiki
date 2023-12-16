@@ -23,35 +23,30 @@ This page serves to recognize those who have contributed to this project. To add
 
 ### Chinese
 
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser655960 "Unknown @ CurseForge")_ [ⓘ]
+- [BNS333](https://www.curseforge.com/members/bns333 "BNS333 @ CurseForge") ⓘ
 
 ### French
 
-- [Peamouth44](https://www.curseforge.com/members/Peamouth44 "Peamouth44 @ CurseForge") [ⓘ]
+- [Peamouth44](https://www.curseforge.com/members/Peamouth44 "Peamouth44 @ CurseForge") ⓘ
 
 ### German
 
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser43590 "Unknown @ CurseForge")_ [ⓘ]
+- [Bullseiify](https://www.curseforge.com/members/Bullseiify "Bullseiify @ CurseForge") ⓘ
 
 ### Italian
 
-- [Faniel80](https://www.curseforge.com/members/Faniel80 "Faniel80 @ CurseForge") [ⓘ]
+- [Faniel80](https://www.curseforge.com/members/Faniel80 "Faniel80 @ CurseForge") ⓘ
 
 ### Russian
 
-- [ZamestoTV](https://www.curseforge.com/members/hubbotu "ZamestoTV @ CurseForge") [ⓘ]
+- [ZamestoTV](https://www.curseforge.com/members/hubbotu "ZamestoTV @ CurseForge") ⓘ
 
 ### Spanish
 
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser233903 "Unknown @ CurseForge")_ [ⓘ]
+- [Yllelder7](https://www.curseforge.com/members/Yllelder7 "Yllelder7 @ CurseForge") ⓘ
 
----
-
-#### Notes
-
-ⓘ Translation copied from a another project.
+> ⓘ Translation copied from another project.
 
 [//]: # (Links)
 
 [Top]: #Top (Top of the Page)
-[ⓘ]: # (Translation copied from a another project.)
