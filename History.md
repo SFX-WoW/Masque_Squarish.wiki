@@ -49,7 +49,7 @@
 - Added support for the latest  **Masque** API changes.
 - Added **Classic Era** support.
 - Added **Wrath Classic** support.
-- Updated the Interface version for _Retail_ to `100002`.
+- Updated the Interface version for **Retail** to `100002`.
 - Updated the `Cooldown` and `ChargeCooldown` sizes to not overlap the `Normal` regions.
 - Updated the `Flash` regions to use a solid color and positioned them below the `Normal` regions.
 - Updated the size of the `QuestBorder` regions.
