@@ -9,10 +9,7 @@ Welcome to the wiki for **Masque: Squarish**. General information about the proj
   - [Contributors](Contributors "Project Contributors")
   - [History](History "Project History")
 
-## [Tips][Top]
-
-- The wiki can be navigated using the sidebar to the right.
-- Some headers can be clicked to return to the top of the current page.
+<br /><br /><br /><br /><br />
 
 [//]: # (Links)
 
